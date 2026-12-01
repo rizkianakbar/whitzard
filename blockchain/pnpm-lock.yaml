@@ -10,10 +10,10 @@ importers:
     devDependencies:
       '@nomicfoundation/hardhat-ignition':
         specifier: ^3.1.9
-        version: 3.1.9(@nomicfoundation/hardhat-verify@3.1.3(hardhat@3.20.0))(hardhat@3.20.0)
+        version: 3.1.9(@nomicfoundation/hardhat-verify@3.1.3(hardhat@3.23.0))(hardhat@3.23.0)
       '@nomicfoundation/hardhat-toolbox-viem':
         specifier: ^5.0.7
-        version: 5.0.7(108ac93a0f89945e5bc3f39329f278de)
+        version: 5.0.7(faf863c7374d9d687d7f82aab729b8a9)
       '@openzeppelin/contracts':
         specifier: ^5.7.0
         version: 5.7.0
@@ -24,8 +24,8 @@ importers:
         specifier: github:foundry-rs/forge-std#v1.16.2
         version: https://codeload.github.com/foundry-rs/forge-std/tar.gz/bf647bd6046f2f7da30d0c2bf435e5c76a780c1b
       hardhat:
-        specifier: ^3.20.0
-        version: 3.20.0
+        specifier: ^3.23.0
+        version: 3.23.0
       typescript:
         specifier: ~6.0.3
         version: 6.0.3
@@ -283,54 +283,54 @@ packages:
     resolution: {integrity: sha512-X5XaVWZIBCT7HHZGm5I7ZQXDwLG+bGXuSrMQAW+7Zvl87h1kmc1ZB1VSRJcpUfoUrGQp4Fkoxm5kZ+Ms+aW+eA==}
     engines: {node: '>= 20.19.0'}
 
-  '@nomicfoundation/edr-darwin-arm64@0.23.0':
-    resolution: {integrity: sha512-XB0Wpvj21Cn0FCwMyafKRTSUGLLBCOSunURvTZpOloptS5gTd8ERUOz8bth0ZqToWNjjqfF4HYuekJX/gCrdKw==}
+  '@nomicfoundation/edr-darwin-arm64@0.26.0':
+    resolution: {integrity: sha512-FgK0BmUtWXX6K16I41hgS6s3MXxFxMRWZIbP1iWbKzYNSP2k5ukYatLiUWZefCBfm2krKBMhm0RKEzBc6+p+jw==}
     engines: {node: '>= 22'}
     cpu: [arm64]
     os: [darwin]
 
-  '@nomicfoundation/edr-darwin-x64@0.23.0':
-    resolution: {integrity: sha512-SlKLi1rrp4hxHMJ+lZCv9jho4Mb9uD1Y65hXg2CHGP3MiA/ITxLp4FmbIwmng6HOtQVrl2bBHJ1QQIlfhb5ICA==}
+  '@nomicfoundation/edr-darwin-x64@0.26.0':
+    resolution: {integrity: sha512-19JR69RN/ey5ACVG/q88vA2IGRES3pqVNwTjcP78Ekc//AtxfBuxD1kTRKuYv5ikfAGhhGKjzakcCNt5cXQ7lg==}
     engines: {node: '>= 22'}
     cpu: [x64]
     os: [darwin]
 
-  '@nomicfoundation/edr-linux-arm64-gnu@0.23.0':
-    resolution: {integrity: sha512-1zaY7l0ZFvGpIM67AgiA9p2CBCSuz77VMO07N9UU+yP9EQk7xGA/y7A1PdmelVmxoFAfNJukZfdda53I+FfbvQ==}
+  '@nomicfoundation/edr-linux-arm64-gnu@0.26.0':
+    resolution: {integrity: sha512-oQAuKsfQEzrQ7pRvCRvr3nb5xTL/z3ODk/T9J6qr6GvCsCX9Kj5OvpyQmCYTGJktWhOSeWdg3V53EDLU6U9BzA==}
     engines: {node: '>= 22'}
     cpu: [arm64]
     os: [linux]
     libc: [glibc]
 
-  '@nomicfoundation/edr-linux-arm64-musl@0.23.0':
-    resolution: {integrity: sha512-MVyvWuuN93Le7Y4SuAhzhJJaHkP1cfdzIl/rIWR/iXwRc4TOaVY//wHJjW+a3vX7lOxPaKOawTL5N784KUHbKQ==}
+  '@nomicfoundation/edr-linux-arm64-musl@0.26.0':
+    resolution: {integrity: sha512-Dx5SxM4R3UWaSRNZEjS2Q/DzDSThj33tWg3IplJPRsiuONKqUK6puHBzXLFnOJqUjYzI3P6uRy4xWzW8BjBfcw==}
     engines: {node: '>= 22'}
     cpu: [arm64]
     os: [linux]
     libc: [musl]
 
-  '@nomicfoundation/edr-linux-x64-gnu@0.23.0':
-    resolution: {integrity: sha512-SABJqlOsEC/aLxxc6crBse5g09Ee1YtYfDGGGR7wEb36ZXMRpC+YQXWz5y8JnD8C0Xm6wkO40J/tQamaFvfWEA==}
+  '@nomicfoundation/edr-linux-x64-gnu@0.26.0':
+    resolution: {integrity: sha512-9Mh3Niq/CzVQOebB67z+dVFtlrQTggdvTD0V1hgpyjC1STKDXq06JzIoklbCbDoPXXzXteWa8iUhnwjeB49COw==}
     engines: {node: '>= 22'}
     cpu: [x64]
     os: [linux]
     libc: [glibc]
 
-  '@nomicfoundation/edr-linux-x64-musl@0.23.0':
-    resolution: {integrity: sha512-TIgZjPrHhS+L1+CPv99QrGBpRXrazC3Iox3f6XvNEd2aZX1L9a6BLVG1XmS+3OyMb+Qd+vjMIhB3qi7HawbfUA==}
+  '@nomicfoundation/edr-linux-x64-musl@0.26.0':
+    resolution: {integrity: sha512-/IX6Dt8YROp0lX8URcLkWrhxdTLMi8eZZTdp1AQf6hFwW1Q72epKCrz86pscfyhVrX33ccYWiDe1PlxRFQAj4Q==}
     engines: {node: '>= 22'}
     cpu: [x64]
     os: [linux]
     libc: [musl]
 
-  '@nomicfoundation/edr-win32-x64-msvc@0.23.0':
-    resolution: {integrity: sha512-vMEZMPk+GbvLHfbS3lCVr+ufJvKhOwtKM0UuZxjnAllBaiojh+v7LRoTc/RN50puzz3WpbyHuvgwqDkEIIj8Lg==}
+  '@nomicfoundation/edr-win32-x64-msvc@0.26.0':
+    resolution: {integrity: sha512-Fqnpqf2z4GKyXDWqJfDYUYyDsWkuLCJ0cdJ7t93OT3A5PooNixtpI8um9HM8yHkqxPeel9Ruy8vvcIcBEXgoIw==}
     engines: {node: '>= 22'}
     cpu: [x64]
     os: [win32]
 
-  '@nomicfoundation/edr@0.23.0':
-    resolution: {integrity: sha512-fgFHg55qJPsT7EKtL3OEkcSprplXRbzGOegCtQwaHERpHihWf0Wlyhsdj1S4FIW48rkxklTit3kWTZDUpOmyNw==}
+  '@nomicfoundation/edr@0.26.0':
+    resolution: {integrity: sha512-KRsXuAejPwkOYfuoTYpEJzIvzjbqwXrHcEzUJCKe2I4qz3uZ2/9rY0l25rA+yLf4oGMCKlXfuORKmzZHWsPZAg==}
     engines: {node: '>= 22'}
 
   '@nomicfoundation/hardhat-errors@3.1.3':
@@ -388,6 +388,9 @@ packages:
   '@nomicfoundation/hardhat-utils@5.0.0':
     resolution: {integrity: sha512-/QAYZRoNUrZhSPu2YoTzGz8i1Pn2MJ3m3eUugLzw7/gQYDTNEh1YgK5Oe1TWHG1Hf3WppLubwS8kMaqn08Fqgg==}
 
+  '@nomicfoundation/hardhat-utils@5.2.0':
+    resolution: {integrity: sha512-wxKp41UoY2B807XdE4GLGRE1YBU+fYrfLth8AyMCkNa31S9WW46ChZmhYPpwa6vWZSKirjnLa9wOXY2q5SmO2Q==}
+
   '@nomicfoundation/hardhat-vendored@3.0.4':
     resolution: {integrity: sha512-RO8Otj1FvRvxJmXzkxh1vTwK/+cqSVPYLqY6RrWkmzHEEcxnAwAFsBYdW7xyTEyW/pVbSSNd2gs3aoGdGZaoNA==}
 
@@ -411,6 +414,11 @@ packages:
 
   '@nomicfoundation/hardhat-zod-utils@3.0.8':
     resolution: {integrity: sha512-BMg06ZY7HxfOW1FoUKlSs1QmYmqxPHRsihxl3DeRSiFO0UUDVPrVoVhlWRKUB99LGSVLDF+97wGfIlI49tKTYg==}
+    peerDependencies:
+      zod: ^3.23.8
+
+  '@nomicfoundation/hardhat-zod-utils@3.0.9':
+    resolution: {integrity: sha512-KSlTWx6mvOGr06aVs3RKoNE+UVdkEsLqMNpak5Ag+6ZqklBs+SOPJeLjjyuXcneBkf7Rwpa8qQdTSKDJx3Dt+Q==}
     peerDependencies:
       zod: ^3.23.8
 
@@ -571,7 +579,7 @@ packages:
     engines: {node: '>=6.0.0'}
 
   forge-std@https://codeload.github.com/foundry-rs/forge-std/tar.gz/bf647bd6046f2f7da30d0c2bf435e5c76a780c1b:
-    resolution: {tarball: https://codeload.github.com/foundry-rs/forge-std/tar.gz/bf647bd6046f2f7da30d0c2bf435e5c76a780c1b}
+    resolution: {gitHosted: true, tarball: https://codeload.github.com/foundry-rs/forge-std/tar.gz/bf647bd6046f2f7da30d0c2bf435e5c76a780c1b}
     version: 1.16.2
 
   fsevents@2.3.3:
@@ -579,8 +587,8 @@ packages:
     engines: {node: ^8.16.0 || ^10.6.0 || >=11.0.0}
     os: [darwin]
 
-  hardhat@3.20.0:
-    resolution: {integrity: sha512-zB9s0z0TS0UDPrb4oaRuYufZNfQ9RgOE67x89iVZl7QAYUnEBdPHv63ZWrx3bA/vVigdzgEYREs4jEU/cMsrrQ==}
+  hardhat@3.23.0:
+    resolution: {integrity: sha512-FLPA4+G1y4WV+rbe7gGMegoiI33XDyew0lQ00Ax7Xg0ogMkJ8MHLw4yh24jH8F4ihQ0RRly5q4rgy9S2xfxcIg==}
     hasBin: true
 
   has-flag@4.0.0:
@@ -950,108 +958,108 @@ snapshots:
 
   '@noble/hashes@2.4.0': {}
 
-  '@nomicfoundation/edr-darwin-arm64@0.23.0':
+  '@nomicfoundation/edr-darwin-arm64@0.26.0':
     optional: true
 
-  '@nomicfoundation/edr-darwin-x64@0.23.0':
+  '@nomicfoundation/edr-darwin-x64@0.26.0':
     optional: true
 
-  '@nomicfoundation/edr-linux-arm64-gnu@0.23.0':
+  '@nomicfoundation/edr-linux-arm64-gnu@0.26.0':
     optional: true
 
-  '@nomicfoundation/edr-linux-arm64-musl@0.23.0':
+  '@nomicfoundation/edr-linux-arm64-musl@0.26.0':
     optional: true
 
-  '@nomicfoundation/edr-linux-x64-gnu@0.23.0':
+  '@nomicfoundation/edr-linux-x64-gnu@0.26.0':
     optional: true
 
-  '@nomicfoundation/edr-linux-x64-musl@0.23.0':
+  '@nomicfoundation/edr-linux-x64-musl@0.26.0':
     optional: true
 
-  '@nomicfoundation/edr-win32-x64-msvc@0.23.0':
+  '@nomicfoundation/edr-win32-x64-msvc@0.26.0':
     optional: true
 
-  '@nomicfoundation/edr@0.23.0':
+  '@nomicfoundation/edr@0.26.0':
     optionalDependencies:
-      '@nomicfoundation/edr-darwin-arm64': 0.23.0
-      '@nomicfoundation/edr-darwin-x64': 0.23.0
-      '@nomicfoundation/edr-linux-arm64-gnu': 0.23.0
-      '@nomicfoundation/edr-linux-arm64-musl': 0.23.0
-      '@nomicfoundation/edr-linux-x64-gnu': 0.23.0
-      '@nomicfoundation/edr-linux-x64-musl': 0.23.0
-      '@nomicfoundation/edr-win32-x64-msvc': 0.23.0
+      '@nomicfoundation/edr-darwin-arm64': 0.26.0
+      '@nomicfoundation/edr-darwin-x64': 0.26.0
+      '@nomicfoundation/edr-linux-arm64-gnu': 0.26.0
+      '@nomicfoundation/edr-linux-arm64-musl': 0.26.0
+      '@nomicfoundation/edr-linux-x64-gnu': 0.26.0
+      '@nomicfoundation/edr-linux-x64-musl': 0.26.0
+      '@nomicfoundation/edr-win32-x64-msvc': 0.26.0
 
   '@nomicfoundation/hardhat-errors@3.1.3':
     dependencies:
       '@nomicfoundation/hardhat-utils': 5.0.0
 
-  '@nomicfoundation/hardhat-ignition-viem@3.1.6(@nomicfoundation/hardhat-ignition@3.1.9(@nomicfoundation/hardhat-verify@3.1.3(hardhat@3.20.0))(hardhat@3.20.0))(@nomicfoundation/hardhat-verify@3.1.3(hardhat@3.20.0))(@nomicfoundation/hardhat-viem@3.0.10(hardhat@3.20.0)(viem@2.57.7(typescript@6.0.3)(zod@3.25.76)))(@nomicfoundation/ignition-core@3.1.11)(hardhat@3.20.0)(viem@2.57.7(typescript@6.0.3)(zod@3.25.76))':
+  '@nomicfoundation/hardhat-ignition-viem@3.1.6(@nomicfoundation/hardhat-ignition@3.1.9(@nomicfoundation/hardhat-verify@3.1.3(hardhat@3.23.0))(hardhat@3.23.0))(@nomicfoundation/hardhat-verify@3.1.3(hardhat@3.23.0))(@nomicfoundation/hardhat-viem@3.0.10(hardhat@3.23.0)(viem@2.57.7(typescript@6.0.3)(zod@3.25.76)))(@nomicfoundation/ignition-core@3.1.11)(hardhat@3.23.0)(viem@2.57.7(typescript@6.0.3)(zod@3.25.76))':
     dependencies:
       '@nomicfoundation/hardhat-errors': 3.1.3
-      '@nomicfoundation/hardhat-ignition': 3.1.9(@nomicfoundation/hardhat-verify@3.1.3(hardhat@3.20.0))(hardhat@3.20.0)
-      '@nomicfoundation/hardhat-verify': 3.1.3(hardhat@3.20.0)
-      '@nomicfoundation/hardhat-viem': 3.0.10(hardhat@3.20.0)(viem@2.57.7(typescript@6.0.3)(zod@3.25.76))
+      '@nomicfoundation/hardhat-ignition': 3.1.9(@nomicfoundation/hardhat-verify@3.1.3(hardhat@3.23.0))(hardhat@3.23.0)
+      '@nomicfoundation/hardhat-verify': 3.1.3(hardhat@3.23.0)
+      '@nomicfoundation/hardhat-viem': 3.0.10(hardhat@3.23.0)(viem@2.57.7(typescript@6.0.3)(zod@3.25.76))
       '@nomicfoundation/ignition-core': 3.1.11
-      hardhat: 3.20.0
+      hardhat: 3.23.0
       viem: 2.57.7(typescript@6.0.3)(zod@3.25.76)
 
-  '@nomicfoundation/hardhat-ignition@3.1.9(@nomicfoundation/hardhat-verify@3.1.3(hardhat@3.20.0))(hardhat@3.20.0)':
+  '@nomicfoundation/hardhat-ignition@3.1.9(@nomicfoundation/hardhat-verify@3.1.3(hardhat@3.23.0))(hardhat@3.23.0)':
     dependencies:
       '@nomicfoundation/hardhat-errors': 3.1.3
       '@nomicfoundation/hardhat-utils': 5.0.0
-      '@nomicfoundation/hardhat-verify': 3.1.3(hardhat@3.20.0)
+      '@nomicfoundation/hardhat-verify': 3.1.3(hardhat@3.23.0)
       '@nomicfoundation/ignition-core': 3.1.11
       '@nomicfoundation/ignition-ui': 3.2.0
-      hardhat: 3.20.0
+      hardhat: 3.23.0
       json5: 2.2.3
       prompts: 2.4.2
     transitivePeerDependencies:
       - bufferutil
       - utf-8-validate
 
-  '@nomicfoundation/hardhat-keystore@3.1.2(hardhat@3.20.0)':
+  '@nomicfoundation/hardhat-keystore@3.1.2(hardhat@3.23.0)':
     dependencies:
       '@noble/ciphers': 2.4.0
       '@noble/hashes': 2.4.0
       '@nomicfoundation/hardhat-errors': 3.1.3
       '@nomicfoundation/hardhat-utils': 5.0.0
       '@nomicfoundation/hardhat-zod-utils': 3.0.8(zod@3.25.76)
-      hardhat: 3.20.0
+      hardhat: 3.23.0
       zod: 3.25.76
 
-  '@nomicfoundation/hardhat-network-helpers@3.0.12(hardhat@3.20.0)':
+  '@nomicfoundation/hardhat-network-helpers@3.0.12(hardhat@3.23.0)':
     dependencies:
       '@nomicfoundation/hardhat-errors': 3.1.3
       '@nomicfoundation/hardhat-utils': 5.0.0
-      hardhat: 3.20.0
+      hardhat: 3.23.0
 
   '@nomicfoundation/hardhat-node-test-reporter@3.1.1':
     dependencies:
       '@actions/core': 3.0.1
       jest-diff: 30.5.2
 
-  '@nomicfoundation/hardhat-node-test-runner@3.1.1(hardhat@3.20.0)':
+  '@nomicfoundation/hardhat-node-test-runner@3.1.1(hardhat@3.23.0)':
     dependencies:
       '@nomicfoundation/hardhat-errors': 3.1.3
       '@nomicfoundation/hardhat-node-test-reporter': 3.1.1
       '@nomicfoundation/hardhat-utils': 5.0.0
       '@nomicfoundation/hardhat-zod-utils': 3.0.8(zod@3.25.76)
-      hardhat: 3.20.0
+      hardhat: 3.23.0
       tsx: 4.23.15
       zod: 3.25.76
 
-  '@nomicfoundation/hardhat-toolbox-viem@5.0.7(108ac93a0f89945e5bc3f39329f278de)':
+  '@nomicfoundation/hardhat-toolbox-viem@5.0.7(faf863c7374d9d687d7f82aab729b8a9)':
     dependencies:
-      '@nomicfoundation/hardhat-ignition': 3.1.9(@nomicfoundation/hardhat-verify@3.1.3(hardhat@3.20.0))(hardhat@3.20.0)
-      '@nomicfoundation/hardhat-ignition-viem': 3.1.6(@nomicfoundation/hardhat-ignition@3.1.9(@nomicfoundation/hardhat-verify@3.1.3(hardhat@3.20.0))(hardhat@3.20.0))(@nomicfoundation/hardhat-verify@3.1.3(hardhat@3.20.0))(@nomicfoundation/hardhat-viem@3.0.10(hardhat@3.20.0)(viem@2.57.7(typescript@6.0.3)(zod@3.25.76)))(@nomicfoundation/ignition-core@3.1.11)(hardhat@3.20.0)(viem@2.57.7(typescript@6.0.3)(zod@3.25.76))
-      '@nomicfoundation/hardhat-keystore': 3.1.2(hardhat@3.20.0)
-      '@nomicfoundation/hardhat-network-helpers': 3.0.12(hardhat@3.20.0)
-      '@nomicfoundation/hardhat-node-test-runner': 3.1.1(hardhat@3.20.0)
-      '@nomicfoundation/hardhat-verify': 3.1.3(hardhat@3.20.0)
-      '@nomicfoundation/hardhat-viem': 3.0.10(hardhat@3.20.0)(viem@2.57.7(typescript@6.0.3)(zod@3.25.76))
-      '@nomicfoundation/hardhat-viem-assertions': 3.1.4(@nomicfoundation/hardhat-viem@3.0.10(hardhat@3.20.0)(viem@2.57.7(typescript@6.0.3)(zod@3.25.76)))(hardhat@3.20.0)(viem@2.57.7(typescript@6.0.3)(zod@3.25.76))
+      '@nomicfoundation/hardhat-ignition': 3.1.9(@nomicfoundation/hardhat-verify@3.1.3(hardhat@3.23.0))(hardhat@3.23.0)
+      '@nomicfoundation/hardhat-ignition-viem': 3.1.6(@nomicfoundation/hardhat-ignition@3.1.9(@nomicfoundation/hardhat-verify@3.1.3(hardhat@3.23.0))(hardhat@3.23.0))(@nomicfoundation/hardhat-verify@3.1.3(hardhat@3.23.0))(@nomicfoundation/hardhat-viem@3.0.10(hardhat@3.23.0)(viem@2.57.7(typescript@6.0.3)(zod@3.25.76)))(@nomicfoundation/ignition-core@3.1.11)(hardhat@3.23.0)(viem@2.57.7(typescript@6.0.3)(zod@3.25.76))
+      '@nomicfoundation/hardhat-keystore': 3.1.2(hardhat@3.23.0)
+      '@nomicfoundation/hardhat-network-helpers': 3.0.12(hardhat@3.23.0)
+      '@nomicfoundation/hardhat-node-test-runner': 3.1.1(hardhat@3.23.0)
+      '@nomicfoundation/hardhat-verify': 3.1.3(hardhat@3.23.0)
+      '@nomicfoundation/hardhat-viem': 3.0.10(hardhat@3.23.0)(viem@2.57.7(typescript@6.0.3)(zod@3.25.76))
+      '@nomicfoundation/hardhat-viem-assertions': 3.1.4(@nomicfoundation/hardhat-viem@3.0.10(hardhat@3.23.0)(viem@2.57.7(typescript@6.0.3)(zod@3.25.76)))(hardhat@3.23.0)(viem@2.57.7(typescript@6.0.3)(zod@3.25.76))
       '@nomicfoundation/ignition-core': 3.1.11
-      hardhat: 3.20.0
+      hardhat: 3.23.0
       viem: 2.57.7(typescript@6.0.3)(zod@3.25.76)
 
   '@nomicfoundation/hardhat-utils@5.0.0':
@@ -1065,36 +1073,53 @@ snapshots:
       rfdc: 1.4.1
       undici: 7.30.1
 
+  '@nomicfoundation/hardhat-utils@5.2.0':
+    dependencies:
+      '@streamparser/json-node': 0.0.26
+      env-paths: 4.0.0
+      ethereum-cryptography: 3.2.0
+      fast-equals: 6.2.1
+      json-stream-stringify: 3.1.7
+      micro-eth-signer: 0.19.0
+      rfdc: 1.4.1
+      undici: 7.30.1
+
   '@nomicfoundation/hardhat-vendored@3.0.4': {}
 
-  '@nomicfoundation/hardhat-verify@3.1.3(hardhat@3.20.0)':
+  '@nomicfoundation/hardhat-verify@3.1.3(hardhat@3.23.0)':
     dependencies:
       '@nomicfoundation/hardhat-errors': 3.1.3
       '@nomicfoundation/hardhat-utils': 5.0.0
       '@nomicfoundation/hardhat-zod-utils': 3.0.8(zod@3.25.76)
       cbor2: 2.4.0
-      hardhat: 3.20.0
+      hardhat: 3.23.0
       zod: 3.25.76
 
-  '@nomicfoundation/hardhat-viem-assertions@3.1.4(@nomicfoundation/hardhat-viem@3.0.10(hardhat@3.20.0)(viem@2.57.7(typescript@6.0.3)(zod@3.25.76)))(hardhat@3.20.0)(viem@2.57.7(typescript@6.0.3)(zod@3.25.76))':
+  '@nomicfoundation/hardhat-viem-assertions@3.1.4(@nomicfoundation/hardhat-viem@3.0.10(hardhat@3.23.0)(viem@2.57.7(typescript@6.0.3)(zod@3.25.76)))(hardhat@3.23.0)(viem@2.57.7(typescript@6.0.3)(zod@3.25.76))':
     dependencies:
       '@nomicfoundation/hardhat-errors': 3.1.3
       '@nomicfoundation/hardhat-utils': 5.0.0
-      '@nomicfoundation/hardhat-viem': 3.0.10(hardhat@3.20.0)(viem@2.57.7(typescript@6.0.3)(zod@3.25.76))
-      hardhat: 3.20.0
+      '@nomicfoundation/hardhat-viem': 3.0.10(hardhat@3.23.0)(viem@2.57.7(typescript@6.0.3)(zod@3.25.76))
+      hardhat: 3.23.0
       viem: 2.57.7(typescript@6.0.3)(zod@3.25.76)
 
-  '@nomicfoundation/hardhat-viem@3.0.10(hardhat@3.20.0)(viem@2.57.7(typescript@6.0.3)(zod@3.25.76))':
+  '@nomicfoundation/hardhat-viem@3.0.10(hardhat@3.23.0)(viem@2.57.7(typescript@6.0.3)(zod@3.25.76))':
     dependencies:
       '@nomicfoundation/hardhat-errors': 3.1.3
       '@nomicfoundation/hardhat-utils': 5.0.0
-      hardhat: 3.20.0
+      hardhat: 3.23.0
       viem: 2.57.7(typescript@6.0.3)(zod@3.25.76)
 
   '@nomicfoundation/hardhat-zod-utils@3.0.8(zod@3.25.76)':
     dependencies:
       '@nomicfoundation/hardhat-errors': 3.1.3
       '@nomicfoundation/hardhat-utils': 5.0.0
+      zod: 3.25.76
+
+  '@nomicfoundation/hardhat-zod-utils@3.0.9(zod@3.25.76)':
+    dependencies:
+      '@nomicfoundation/hardhat-errors': 3.1.3
+      '@nomicfoundation/hardhat-utils': 5.2.0
       zod: 3.25.76
 
   '@nomicfoundation/ignition-core@3.1.11':
@@ -1288,13 +1313,13 @@ snapshots:
   fsevents@2.3.3:
     optional: true
 
-  hardhat@3.20.0:
+  hardhat@3.23.0:
     dependencies:
-      '@nomicfoundation/edr': 0.23.0
+      '@nomicfoundation/edr': 0.26.0
       '@nomicfoundation/hardhat-errors': 3.1.3
-      '@nomicfoundation/hardhat-utils': 5.0.0
+      '@nomicfoundation/hardhat-utils': 5.2.0
       '@nomicfoundation/hardhat-vendored': 3.0.4
-      '@nomicfoundation/hardhat-zod-utils': 3.0.8(zod@3.25.76)
+      '@nomicfoundation/hardhat-zod-utils': 3.0.9(zod@3.25.76)
       '@nomicfoundation/solidity-analyzer': 0.1.2
       '@sentry/core': 9.47.2
       adm-zip: 0.6.1
